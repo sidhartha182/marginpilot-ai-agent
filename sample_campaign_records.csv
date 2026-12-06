@@ -1,0 +1,85 @@
+date,store,campaign_id,campaign,channel,period,orders,sales,food,fees,discounts,ads
+2026-10-05,Queens,discount,20% lunch offer,DoorDash,Before,15,432,139,87,44,72
+2026-10-06,Queens,discount,20% lunch offer,DoorDash,Before,15,468,149,93,46,78
+2026-10-07,Queens,discount,20% lunch offer,DoorDash,Before,18,540,173,108,54,90
+2026-10-08,Queens,discount,20% lunch offer,DoorDash,Before,19,540,173,109,55,90
+2026-10-09,Queens,discount,20% lunch offer,DoorDash,Before,16,504,161,100,50,84
+2026-10-10,Queens,discount,20% lunch offer,DoorDash,Before,20,612,195,122,61,102
+2026-10-11,Queens,discount,20% lunch offer,DoorDash,Before,17,504,162,101,50,84
+2026-10-12,Queens,discount,20% lunch offer,DoorDash,Pilot,14,404,130,81,41,36
+2026-10-13,Queens,discount,20% lunch offer,DoorDash,Pilot,14,436,139,87,43,39
+2026-10-14,Queens,discount,20% lunch offer,DoorDash,Pilot,17,504,161,100,50,45
+2026-10-15,Queens,discount,20% lunch offer,DoorDash,Pilot,17,505,162,101,51,45
+2026-10-16,Queens,discount,20% lunch offer,DoorDash,Pilot,15,470,150,94,47,42
+2026-10-17,Queens,discount,20% lunch offer,DoorDash,Pilot,19,571,182,114,57,51
+2026-10-18,Queens,discount,20% lunch offer,DoorDash,Pilot,16,470,151,95,47,42
+2026-10-05,Brooklyn,discount,20% lunch offer,DoorDash,Before,12,360,116,72,36,60
+2026-10-06,Brooklyn,discount,20% lunch offer,DoorDash,Before,13,390,124,78,39,65
+2026-10-07,Brooklyn,discount,20% lunch offer,DoorDash,Before,15,450,144,90,45,75
+2026-10-08,Brooklyn,discount,20% lunch offer,DoorDash,Before,15,450,145,90,45,75
+2026-10-09,Brooklyn,discount,20% lunch offer,DoorDash,Before,14,420,134,84,42,70
+2026-10-10,Brooklyn,discount,20% lunch offer,DoorDash,Before,17,510,163,102,51,85
+2026-10-11,Brooklyn,discount,20% lunch offer,DoorDash,Before,14,420,134,84,42,70
+2026-10-12,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,13,375,120,75,38,60
+2026-10-13,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,13,405,129,81,40,65
+2026-10-14,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,16,468,150,93,47,75
+2026-10-15,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,16,469,150,94,47,75
+2026-10-16,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,14,436,139,87,43,70
+2026-10-17,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,17,530,170,106,53,85
+2026-10-18,Brooklyn,discount,20% lunch offer,DoorDash,Pilot,15,437,140,88,44,70
+2026-10-05,Queens,delivery,Free delivery offer,Uber Eats,Before,11,324,108,65,33,48
+2026-10-06,Queens,delivery,Free delivery offer,Uber Eats,Before,11,351,117,70,35,52
+2026-10-07,Queens,delivery,Free delivery offer,Uber Eats,Before,14,405,135,81,41,60
+2026-10-08,Queens,delivery,Free delivery offer,Uber Eats,Before,14,405,135,82,41,60
+2026-10-09,Queens,delivery,Free delivery offer,Uber Eats,Before,12,378,126,75,37,56
+2026-10-10,Queens,delivery,Free delivery offer,Uber Eats,Before,15,459,153,91,45,68
+2026-10-11,Queens,delivery,Free delivery offer,Uber Eats,Before,13,378,126,76,38,56
+2026-10-12,Queens,delivery,Free delivery offer,Uber Eats,Pilot,8,231,77,47,24,24
+2026-10-13,Queens,delivery,Free delivery offer,Uber Eats,Pilot,8,249,83,49,24,26
+2026-10-14,Queens,delivery,Free delivery offer,Uber Eats,Pilot,10,288,96,58,29,30
+2026-10-15,Queens,delivery,Free delivery offer,Uber Eats,Pilot,10,289,97,58,29,30
+2026-10-16,Queens,delivery,Free delivery offer,Uber Eats,Pilot,8,268,89,53,26,28
+2026-10-17,Queens,delivery,Free delivery offer,Uber Eats,Pilot,11,326,108,65,33,34
+2026-10-18,Queens,delivery,Free delivery offer,Uber Eats,Pilot,9,269,90,54,27,28
+2026-10-05,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,10,271,91,55,28,43
+2026-10-06,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,9,292,97,58,29,45
+2026-10-07,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,11,337,112,67,33,52
+2026-10-08,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,12,338,113,68,34,53
+2026-10-09,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,10,315,105,63,31,49
+2026-10-10,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,12,382,127,76,38,59
+2026-10-11,Brooklyn,delivery,Free delivery offer,Uber Eats,Before,11,315,105,63,32,49
+2026-10-12,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,10,281,94,57,29,43
+2026-10-13,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,10,304,101,60,30,45
+2026-10-14,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,12,351,117,70,35,52
+2026-10-15,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,12,352,118,71,36,53
+2026-10-16,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,10,327,109,65,32,49
+2026-10-17,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,13,397,132,79,39,59
+2026-10-18,Brooklyn,delivery,Free delivery offer,Uber Eats,Pilot,11,328,109,66,33,49
+2026-10-05,Queens,listing,Sponsored listing,DoorDash,Before,7,180,58,,10,31
+2026-10-06,Queens,listing,Sponsored listing,DoorDash,Before,6,195,62,,10,32
+2026-10-07,Queens,listing,Sponsored listing,DoorDash,Before,7,225,72,,12,37
+2026-10-08,Queens,listing,Sponsored listing,DoorDash,Before,8,225,73,,13,38
+2026-10-09,Queens,listing,Sponsored listing,DoorDash,Before,7,210,67,,11,35
+2026-10-10,Queens,listing,Sponsored listing,DoorDash,Before,8,255,81,,13,42
+2026-10-11,Queens,listing,Sponsored listing,DoorDash,Before,7,210,67,,11,35
+2026-10-12,Queens,listing,Sponsored listing,DoorDash,Pilot,7,191,62,,11,31
+2026-10-13,Queens,listing,Sponsored listing,DoorDash,Pilot,6,206,66,,11,32
+2026-10-14,Queens,listing,Sponsored listing,DoorDash,Pilot,8,239,76,,13,37
+2026-10-15,Queens,listing,Sponsored listing,DoorDash,Pilot,8,239,77,,13,38
+2026-10-16,Queens,listing,Sponsored listing,DoorDash,Pilot,7,222,71,,11,35
+2026-10-17,Queens,listing,Sponsored listing,DoorDash,Pilot,9,270,86,,14,42
+2026-10-18,Queens,listing,Sponsored listing,DoorDash,Pilot,8,223,71,,12,35
+2026-10-05,Brooklyn,listing,Sponsored listing,DoorDash,Before,6,173,56,,10,29
+2026-10-06,Brooklyn,listing,Sponsored listing,DoorDash,Before,6,187,59,,9,31
+2026-10-07,Brooklyn,listing,Sponsored listing,DoorDash,Before,7,216,69,,11,36
+2026-10-08,Brooklyn,listing,Sponsored listing,DoorDash,Before,8,217,70,,12,37
+2026-10-09,Brooklyn,listing,Sponsored listing,DoorDash,Before,6,201,64,,10,33
+2026-10-10,Brooklyn,listing,Sponsored listing,DoorDash,Before,8,244,78,,12,40
+2026-10-11,Brooklyn,listing,Sponsored listing,DoorDash,Before,7,202,65,,11,34
+2026-10-12,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,6,177,57,,10,29
+2026-10-13,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,6,191,61,,9,31
+2026-10-14,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,8,221,71,,12,36
+2026-10-15,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,8,221,71,,12,37
+2026-10-16,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,6,205,65,,10,33
+2026-10-17,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,8,249,79,,12,40
+2026-10-18,Brooklyn,listing,Sponsored listing,DoorDash,Pilot,7,206,66,,11,34
